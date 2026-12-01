@@ -17,17 +17,17 @@ My background in data analytics, business intelligence and analytics engineering
 
 ## Projects
 
-| Project | Platform | Capabilities demonstrated |
+| **Project** | **Platform** | **Capabilities demonstrated** |
 |---|---|---|
-| [01 — Customer Registration Form Automation](./01-first-workflow) | n8n | Form triggers, field mapping, structured data capture and workflow execution |
-| [02 — Lead Capture with Branching Logic](./02-lead-capture-branching) | n8n, Google Sheets, Gmail | Lead qualification, conditional routing, notifications and structured logging |
-| [03 — AI Content Assistant](./03-ai-content-assistant) | n8n, OpenAI | LLM integration, prompt engineering, content summarisation and human review |
-| [04 — Invoice Tracking and Reporting Automation](./04-zapier-invoice-automation) | Zapier, QuickBooks Online, Google Sheets, GPT for Sheets | Business application integration, invoice tracking and AI-assisted reporting |
-| [05 — Customer Enquiry AI Automation](#) | n8n, Gemini, Gmail, Webhooks | AI enquiry classification, priority assessment, human approval and automated email responses |
+| [01 — Customer Registration Form Automation](https://github.com/olufemi-builds/ai-automation-portfolio/blob/main/01-first-workflow) | n8n | Form triggers, field mapping, structured data capture and workflow execution |
+| [02 — Lead Capture with Branching Logic](https://github.com/olufemi-builds/ai-automation-portfolio/blob/main/02-lead-capture-branching) | n8n, Google Sheets, Gmail | Lead qualification, conditional routing, notifications and structured logging |
+| [03 — AI Content Assistant](https://github.com/olufemi-builds/ai-automation-portfolio/blob/main/03-ai-content-assistant) | n8n, OpenAI | LLM integration, prompt engineering, content summarisation and human review |
+| [04 — Invoice Tracking and Reporting Automation](https://github.com/olufemi-builds/ai-automation-portfolio/blob/main/04-zapier-invoice-automation) | Zapier, QuickBooks Online, Google Sheets, GPT for Sheets | Business application integration, invoice tracking and AI-assisted reporting |
 
 ## Engineering Capabilities
 
 ### Workflow Automation
+
 - n8n workflow design and orchestration
 - Zapier automation
 - Microsoft Power Automate
@@ -36,6 +36,7 @@ My background in data analytics, business intelligence and analytics engineering
 - Human-in-the-loop approval processes
 
 ### AI and LLM Integration
+
 - Gemini and OpenAI model integrations
 - Prompt engineering and refinement
 - AI-assisted classification and summarisation
@@ -43,6 +44,7 @@ My background in data analytics, business intelligence and analytics engineering
 - Human review of AI-generated responses
 
 ### APIs and Application Integration
+
 - Webhook-based event handling
 - JSON data structures and payload mapping
 - Third-party application integrations
@@ -50,6 +52,7 @@ My background in data analytics, business intelligence and analytics engineering
 - API integration concepts and practical experimentation
 
 ### Business Process Automation
+
 - Customer enquiry processing
 - Lead capture and qualification
 - Email notifications and responses
@@ -57,6 +60,7 @@ My background in data analytics, business intelligence and analytics engineering
 - Structured operational data capture
 
 ### Testing and Reliability
+
 - Workflow execution testing
 - Input and output validation
 - Conditional-path testing
@@ -81,4 +85,18 @@ Planned areas of development include:
 - Workflow monitoring, error handling and performance reporting
 - Further REST API and third-party service integrations
 
-These are development goals
+These are development goals, not claims of completed implementations. New projects will be added as they are built, tested and documented.
+
+## Responsible Automation
+
+- Credentials, API keys and access tokens must be stored securely and never committed to this repository.
+- Workflow exports must be reviewed and sanitised before publication.
+- Screenshots and sample data must not expose personal, customer or confidential business information.
+- AI-generated outputs should be reviewed by a human before consequential use or external distribution.
+- Workflow limitations and testing evidence should be documented clearly.
+
+## About This Portfolio
+
+This repository focuses on my practical development in AI automation and intelligent business workflows.
+
+It complements my wider work in data analytics, business intelligence, analytics engineering and Microsoft Fabric, while documenting my progression towards more advanced AI integration and business process automation solutions.
