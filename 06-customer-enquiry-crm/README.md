@@ -6,7 +6,7 @@ A standalone customer-operations prototype demonstrating structured enquiry inta
 
 1. Open [index.html](./index.html) in a modern browser, or use the published GitHub Pages link when deployment completes.
 2. Enter a fictional customer's details and enquiry.
-3. Select a service and optionally provide a budget and timeline.
+3. Optionally enter a budget amount and select its currency.
 4. Select **Classify and save lead**.
 5. Open **Lead pipeline** to update the lead status.
 6. Refresh the page to confirm that records remain available in the same browser.
@@ -17,12 +17,15 @@ No Node.js setup, API key or n8n account is required.
 ## Capabilities demonstrated
 
 - Customer enquiry form with input validation
+- Multi-currency budget capture (NGN, USD, GBP, EUR, CAD, AUD, ZAR, GHS and KES)
+- Original budget amount and ISO currency code retained separately; no automatic currency conversion
+- Migration of existing demo budget values into amount and currency fields where the symbol or code can be identified
 - Rule-based service and urgency assessment
 - Lead capture with contact, service, budget, timeline and source fields
 - CRM-style lead statuses: New, Qualified, Contacted, Follow-up required, Won and Lost
 - Human follow-up flag
 - Dashboard metrics for total enquiries, qualified leads, follow-ups and won opportunities
-- Searchable lead pipeline and CSV export (UTF-8 with BOM and ASCII NGN currency labels for spreadsheet compatibility)
+- Searchable lead pipeline and CSV export with separate Budget amount and Currency columns (UTF-8 with BOM)
 - Browser persistence using localStorage
 - Responsive interface
 
@@ -35,6 +38,7 @@ This is a **front-end demonstration prototype**, not a production CRM or deploye
 - WhatsApp, email, voice, booking, invoicing and external CRM integrations are not connected.
 - Follow-up is tracked as a status; no scheduled message or notification is sent.
 - Authentication, role-based access, server-side validation and production security controls are not implemented.
+- Currency values are stored as entered; the prototype does not retrieve exchange rates or convert between currencies.
 
 Use synthetic sample data only. Do not enter real customer or confidential information.
 
