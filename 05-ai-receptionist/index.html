@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Analyst Data Lab AI Receptionist prototype for customer enquiries and lead qualification.">
+<title>ADL AI Receptionist | Analyst Data Lab</title><link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="shell">
+<aside class="sidebar"><div class="brand"><div class="mark">ADL</div><div><b>Analyst Data Lab</b><small>AI Receptionist</small></div></div>
+<p class="section-label">WORKSPACE</p><button class="nav active" data-page="desk">▤ &nbsp; Reception desk <b id="nav-count">0</b></button><button class="nav" data-page="leads">♙ &nbsp; Leads <b id="lead-count">0</b></button>
+<div class="side-bottom"><div class="status"><i></i><div><b>Demo environment</b><small>Local prototype · no live channels</small></div></div><div class="user"><span>AD</span><div><b>ADL Team</b><small>Workspace administrator</small></div></div></div></aside>
+<main><header><div><p class="eyebrow">CUSTOMER OPERATIONS</p><h1 id="title">Reception desk</h1></div><div class="actions"><span class="demo">● DEMO MODE</span><button id="reset" class="secondary">Reset demo</button></div></header>
+<section id="desk">
+<div class="metrics"><article><small>Total enquiries</small><strong id="total">0</strong><label>In this demo session</label></article><article><small>Qualified leads</small><strong id="qualified">0</strong><label>Based on qualification rules</label></article><article><small>Needs human follow-up</small><strong id="followup">0</strong><label>Escalated or awaiting review</label></article></div>
+<div class="columns"><section class="panel chat"><div class="panel-head"><div class="person"><span class="customer">JD</span><div><b>Jordan Davies</b><small>● Website demo conversation</small></div></div><span class="tag">WEB CHAT · SIMULATED</span></div><div class="context"><b>AI RECEPTIONIST</b><span id="conv-state">Collecting requirements</span></div><div id="messages" class="messages" aria-live="polite"><div class="line"><span class="ai">AI</span><div class="bubble bot">Hello! Welcome to Analyst Data Lab. I can help with data analytics, Power BI dashboards and automation enquiries. What would you like help with today?<small>AI Receptionist · just now</small></div></div></div>
+<div class="quick" id="quick"><button>Power BI dashboard</button><button>Data analysis</button><button>AI automation</button></div><form id="chat-form"><input id="message" placeholder="Type a customer message…" autocomplete="off" aria-label="Message"><button>Send ➤</button></form><p class="note">Demo conversation only. Messages are not sent to WhatsApp.</p></section>
+<aside class="panel lead"><div class="panel-head"><div><b>Lead details</b><small>Extracted from this conversation</small></div><span class="live">LIVE DEMO</span></div><div class="lead-body"><div class="lead-status"><div><small>LEAD STATUS</small><b id="status">New enquiry</b></div><span id="badge" class="badge">New</span></div>
+<div class="field"><small>Customer name</small><b id="name">Not provided</b></div><div class="field"><small>Email address</small><b id="email">Not provided</b></div><div class="field"><small>Service interest</small><b id="service">Not identified</b></div><div class="field"><small>Budget</small><b id="budget">Not provided</b></div><div class="field"><small>Timeline</small><b id="timeline">Not provided</b></div><div class="field"><small>Priority</small><b id="priority">Not assessed</b></div>
+<div class="handoff"><b>↗ &nbsp; Human handoff</b><p id="handoff-text">The assistant will flag requests that need a team member.</p></div><button id="handoff-btn" class="primary">Request human follow-up</button></div></aside></div></section>
+<section id="leads" class="hidden"><div class="lead-top"><div><h2>Lead pipeline</h2><p>Enquiries captured during this browser session.</p></div><button id="export" class="secondary">Export CSV ↓</button></div><div class="panel table-wrap"><table><thead><tr><th>CONTACT</th><th>SERVICE</th><th>STATUS</th><th>PRIORITY</th><th>CREATED</th></tr></thead><tbody id="rows"><tr><td colspan="5" class="empty">No leads yet. Start a conversation in the reception desk.</td></tr></tbody></table></div></section>
+<footer>Analyst Data Lab · AI Receptionist prototype · Built for demonstration</footer></main></div><script src="app.js"></script></body></html>
