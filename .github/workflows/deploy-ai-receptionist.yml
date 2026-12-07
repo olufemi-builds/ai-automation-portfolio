@@ -6,6 +6,7 @@ on:
       - main
     paths:
       - '05-ai-receptionist/**'
+      - '06-customer-enquiry-crm/**'
       - '.github/workflows/deploy-ai-receptionist.yml'
   workflow_dispatch:
 
@@ -29,10 +30,15 @@ jobs:
         uses: actions/checkout@v6
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
-      - name: Upload receptionist site
+      - name: Prepare combined portfolio demos
+        run: |
+          mkdir -p public/06-customer-enquiry-crm
+          cp -R 05-ai-receptionist/. public/
+          cp -R 06-customer-enquiry-crm/. public/06-customer-enquiry-crm/
+      - name: Upload portfolio demos
         uses: actions/upload-pages-artifact@v4
         with:
-          path: '05-ai-receptionist'
+          path: 'public'
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
