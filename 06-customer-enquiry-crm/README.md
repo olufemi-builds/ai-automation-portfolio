@@ -22,7 +22,7 @@ No Node.js setup, API key or n8n account is required.
 - CRM-style lead statuses: New, Qualified, Contacted, Follow-up required, Won and Lost
 - Human follow-up flag
 - Dashboard metrics for total enquiries, qualified leads, follow-ups and won opportunities
-- Searchable lead pipeline and CSV export
+- Searchable lead pipeline and CSV export (UTF-8 with BOM for improved spreadsheet compatibility)
 - Browser persistence using localStorage
 - Responsive interface
 
