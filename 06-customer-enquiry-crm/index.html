@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="A standalone customer enquiry and lead management prototype for an AI automation portfolio.">
+<title>Customer Operations Desk | Project 06</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="app">
+<aside class="sidebar">
+  <div class="brand"><span class="brand-mark">CO</span><div><strong>Customer Operations</strong><small>Lead management workspace</small></div></div>
+  <div class="workspace-label">WORKSPACE</div>
+  <button class="nav active" data-view="overview"><span>▦</span> Overview</button>
+  <button class="nav" data-view="pipeline"><span>▤</span> Lead pipeline <b id="nav-total">0</b></button>
+  <div class="sidebar-bottom"><div class="demo-status"><i></i><div><strong>Prototype environment</strong><small>Local browser storage</small></div></div><small class="version">PROJECT 06 · DEMO</small></div>
+</aside>
+<main>
+<header><div><p class="eyebrow">CUSTOMER OPERATIONS</p><h1 id="page-title">Overview</h1><p class="subhead">Capture enquiries, qualify prospects and keep follow-ups visible.</p></div><div class="header-actions"><span class="demo-pill">DEMO DATA</span><button class="button secondary" id="reset">Reset demo</button></div></header>
+<section id="overview-view">
+  <div class="metrics">
+    <article><span>Total enquiries</span><strong id="metric-total">0</strong><small>Saved in this browser</small></article>
+    <article><span>Qualified leads</span><strong id="metric-qualified">0</strong><small>Contact and service details captured</small></article>
+    <article><span>Follow-up required</span><strong id="metric-followup">0</strong><small>Awaiting a team member</small></article>
+    <article><span>Won opportunities</span><strong id="metric-won">0</strong><small>Marked as won</small></article>
+  </div>
+  <div class="layout">
+    <section class="panel">
+      <div class="panel-heading"><div><h2>Capture a new enquiry</h2><p>Enter a sample customer request to create a lead.</p></div><span class="step-tag">INTAKE</span></div>
+      <form id="lead-form">
+        <div class="form-grid">
+          <label>Customer name<input id="customer-name" required placeholder="e.g. Jordan Davies"></label>
+          <label>Email address<input id="customer-email" type="email" required placeholder="name@example.com"></label>
+          <label>Service required<select id="service" required><option value="">Select a service</option><option>AI automation</option><option>Business intelligence</option><option>Website or application</option><option>Consulting</option><option>Other</option></select></label>
+          <label>Estimated budget<input id="budget" placeholder="e.g. ₦250,000"></label>
+          <label>Expected timeline<select id="timeline"><option value="">Not specified</option><option>Urgent</option><option>Within 1 week</option><option>Within 2 weeks</option><option>Within 1 month</option><option>Flexible</option></select></label>
+          <label>Enquiry source<select id="source"><option>Website</option><option>Email</option><option>Referral</option><option>WhatsApp (simulated)</option><option>Other</option></select></label>
+        </div>
+        <label>What does the customer need?<textarea id="message" rows="4" required placeholder="Describe the customer's request, goals or problem…"></textarea></label>
+        <div class="form-footer"><span>Classification uses transparent demo rules, not a live AI model.</span><button class="button primary" type="submit">Classify and save lead</button></div>
+      </form>
+    </section>
+    <aside class="panel assistant-panel">
+      <div class="panel-heading"><div><h2>Enquiry assessment</h2><p>Preview of the intake logic</p></div><span class="spark">✦</span></div>
+      <div class="assessment-icon">✦</div>
+      <h3>Structured lead capture</h3>
+      <p>When you submit an enquiry, the prototype checks the service, contact details and urgency, then suggests a lead status and priority.</p>
+      <div class="logic-list"><div><i>1</i><span>Identify service interest</span></div><div><i>2</i><span>Assess urgency indicators</span></div><div><i>3</i><span>Save the lead for review</span></div><div><i>4</i><span>Flag human follow-up when needed</span></div></div>
+      <div class="notice"><strong>Prototype limitation</strong><p>No external AI, email, WhatsApp or CRM service is connected. Records are saved in this browser only.</p></div>
+    </aside>
+  </div>
+  <section class="panel recent">
+    <div class="panel-heading"><div><h2>Recent enquiries</h2><p>Latest customer records in this demo.</p></div><button class="text-button" data-goto="pipeline">View pipeline →</button></div>
+    <div class="table-scroll"><table><thead><tr><th>CUSTOMER</th><th>SERVICE</th><th>STATUS</th><th>PRIORITY</th><th>FOLLOW-UP</th></tr></thead><tbody id="recent-rows"><tr><td colspan="5" class="empty">No enquiries yet. Add a sample enquiry above.</td></tr></tbody></table></div>
+  </section>
+</section>
+<section id="pipeline-view" class="hidden">
+  <div class="pipeline-toolbar"><div><h2>Lead pipeline</h2><p>Update each lead as the customer journey progresses.</p></div><div class="toolbar-actions"><input id="search" type="search" placeholder="Search customers or services"><button class="button secondary" id="export">Export CSV ↓</button></div></div>
+  <div class="panel table-scroll"><table><thead><tr><th>CUSTOMER</th><th>SERVICE / REQUEST</th><th>BUDGET</th><th>STATUS</th><th>PRIORITY</th><th>FOLLOW-UP</th><th>CREATED</th></tr></thead><tbody id="pipeline-rows"><tr><td colspan="7" class="empty">No leads available.</td></tr></tbody></table></div>
+  <p class="footnote">Changing a status updates the record saved in this browser. No external notification is sent.</p>
+</section>
+<footer>Project 06 · AI Customer Enquiry and Lead Management System · Demonstration prototype</footer>
+</main>
+</div>
+<script src="app.js?v=20261207-1"></script>
+</body></html>
