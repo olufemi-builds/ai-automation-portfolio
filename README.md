@@ -23,6 +23,7 @@ My background in data analytics, business intelligence and analytics engineering
 | [02 — Lead Capture with Branching Logic](https://github.com/olufemi-builds/ai-automation-portfolio/blob/main/02-lead-capture-branching) | n8n, Google Sheets, Gmail | Lead qualification, conditional routing, notifications and structured logging |
 | [03 — AI Content Assistant](https://github.com/olufemi-builds/ai-automation-portfolio/blob/main/03-ai-content-assistant) | n8n, OpenAI | LLM integration, prompt engineering, content summarisation and human review |
 | [04 — Invoice Tracking and Reporting Automation](https://github.com/olufemi-builds/ai-automation-portfolio/blob/main/04-zapier-invoice-automation) | Zapier, QuickBooks Online, Google Sheets, GPT for Sheets | Business application integration, invoice tracking and AI-assisted reporting |
+| [05 — Analyst Data Lab AI Receptionist](https://github.com/olufemi-builds/ai-automation-portfolio/tree/main/05-ai-receptionist) | HTML, CSS, JavaScript | Customer enquiry interface, basic service classification, lead capture, lead review and simulated human handoff |
 
 ## Engineering Capabilities
 
@@ -77,9 +78,9 @@ The portfolio is evolving towards more advanced AI-powered business automation s
 
 Planned areas of development include:
 
-- WhatsApp-based customer enquiry automation
-- AI-powered business FAQ chatbots
-- CRM and lead pipeline integrations
+- Gemini-powered enquiry classification and response generation
+- Persistent lead storage and CRM integration
+- WhatsApp Cloud API customer enquiry integration
 - AI voice receptionist workflows
 - Automated customer follow-up and reminders
 - Workflow monitoring, error handling and performance reporting
