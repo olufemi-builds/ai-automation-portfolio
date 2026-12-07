@@ -1,0 +1,57 @@
+# 06 — AI Customer Enquiry and Lead Management System
+
+A standalone customer-operations prototype demonstrating structured enquiry intake, rule-based lead assessment, CRM-style pipeline management, human follow-up tracking and dashboard metrics.
+
+## Run the prototype
+
+1. Open [index.html](./index.html) in a modern browser, or use the published GitHub Pages link when deployment completes.
+2. Enter a fictional customer's details and enquiry.
+3. Select a service and optionally provide a budget and timeline.
+4. Select **Classify and save lead**.
+5. Open **Lead pipeline** to update the lead status.
+6. Refresh the page to confirm that records remain available in the same browser.
+7. Export the lead records as CSV.
+
+No Node.js setup, API key or n8n account is required.
+
+## Capabilities demonstrated
+
+- Customer enquiry form with input validation
+- Rule-based service and urgency assessment
+- Lead capture with contact, service, budget, timeline and source fields
+- CRM-style lead statuses: New, Qualified, Contacted, Follow-up required, Won and Lost
+- Human follow-up flag
+- Dashboard metrics for total enquiries, qualified leads, follow-ups and won opportunities
+- Searchable lead pipeline and CSV export
+- Browser persistence using localStorage
+- Responsive interface
+
+## Current limitations — read before presenting
+
+This is a **front-end demonstration prototype**, not a production CRM or deployed AI agent.
+
+- Classification uses transparent JavaScript rules; it does not call Gemini, OpenAI or another LLM.
+- Records are stored in the current browser only. They are not shared across users or devices and are not stored in a server-side database.
+- WhatsApp, email, voice, booking, invoicing and external CRM integrations are not connected.
+- Follow-up is tracked as a status; no scheduled message or notification is sent.
+- Authentication, role-based access, server-side validation and production security controls are not implemented.
+
+Use synthetic sample data only. Do not enter real customer or confidential information.
+
+## Next engineering milestones
+
+1. Add a secure backend and persistent database.
+2. Replace rule-based assessment with an LLM endpoint and structured output validation.
+3. Add authentication, access controls, audit history and server-side validation.
+4. Add scheduled follow-up workflows and delivery/error tracking.
+5. Integrate email and Meta WhatsApp Cloud API in a test environment.
+6. Add voice transcription and speech responses.
+7. Add booking, invoicing and workflow monitoring integrations.
+
+## Architecture direction
+
+Website enquiry interface → validation and classification → lead record → CRM pipeline → follow-up queue / human review → performance dashboard.
+
+## Portfolio summary
+
+Project 06 builds on earlier lead-capture and receptionist prototypes by demonstrating a more complete front-end lead-management workflow. It shows how enquiry information can be structured, prioritised, retained in a browser and managed through a sales-style pipeline. Live AI, messaging channels, backend storage and production CRM integrations remain future work.
