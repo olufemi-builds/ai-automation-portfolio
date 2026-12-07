@@ -29,6 +29,19 @@ No Node.js setup, API key or n8n account is required.
 - Browser persistence using localStorage
 - Responsive interface
 
+## Verification performed
+
+The published demonstration has been manually tested with fictional records:
+
+- Captured leads with NGN and USD budgets and confirmed that the amount and currency are displayed separately.
+- Confirmed that complete enquiry records are classified as Qualified under the current demo rules.
+- Submitted an enquiry with the timeline set to Urgent and confirmed High priority and Follow-up required.
+- Changed that urgent lead's status to Contacted and confirmed that its follow-up flag changed to Not flagged.
+- Confirmed that lead records remain available after refreshing the same browser.
+- Exported the records to CSV and verified separate Budget amount and Currency columns, along with the customer, contact, service, timeline, source, message, status, priority and follow-up fields.
+
+These checks validate the current browser-based demonstration only. They do not represent production load, security, multi-user or external integration testing.
+
 ## Current limitations — read before presenting
 
 This is a **front-end demonstration prototype**, not a production CRM or deployed AI agent.
