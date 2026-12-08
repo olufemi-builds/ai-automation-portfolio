@@ -25,6 +25,7 @@ My background in data analytics, business intelligence and analytics engineering
 | [04 — Invoice Tracking and Reporting Automation](https://github.com/olufemi-builds/ai-automation-portfolio/blob/main/04-zapier-invoice-automation) | Zapier, QuickBooks Online, Google Sheets, GPT for Sheets | Business application integration, invoice tracking and AI-assisted reporting |
 | [05 — Analyst Data Lab AI Receptionist](https://github.com/olufemi-builds/ai-automation-portfolio/tree/main/05-ai-receptionist) | HTML, CSS, JavaScript | Customer enquiry interface, basic service classification, lead capture, lead review and simulated human handoff |
 | [06 — Customer Enquiry and Lead Management System](https://github.com/olufemi-builds/ai-automation-portfolio/tree/main/06-customer-enquiry-crm) | HTML, CSS, JavaScript, localStorage | Enquiry intake, rule-based assessment, CRM-style pipeline, browser persistence, follow-up tracking and CSV export |
+| [07 — Customer Operations API](https://github.com/olufemi-builds/ai-automation-portfolio/tree/main/07-customer-operations-api) | Python, FastAPI, PostgreSQL | REST API development, customer CRUD operations, database connectivity, request validation and HTTP status handling |
 
 ## Engineering Capabilities
 
