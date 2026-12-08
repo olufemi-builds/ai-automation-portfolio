@@ -6,7 +6,7 @@ A REST API for managing customer records with Python, FastAPI and PostgreSQL.
 
 This project provides the backend foundation for a customer operations system. It exposes endpoints for creating, retrieving, updating and deleting customer records stored in PostgreSQL.
 
-## Technology stack
+## Technology Stack
 
 - Python
 - FastAPI
@@ -26,7 +26,7 @@ This project provides the backend foundation for a customer operations system. I
 - Appropriate HTTP responses, including not-found and conflict responses
 - Interactive API documentation through Swagger UI
 
-## API endpoints
+## API Endpoints
 
 | Method | Endpoint | Description |
 |---|---|---|
@@ -39,7 +39,7 @@ This project provides the backend foundation for a customer operations system. I
 | PUT | `/customers/{customer_id}` | Update a customer |
 | DELETE | `/customers/{customer_id}` | Delete a customer |
 
-## Local setup
+## Local Setup
 
 ### Prerequisites
 
@@ -69,7 +69,9 @@ pip install -r requirements.txt
 
 ### 4. Create the PostgreSQL database
 
-Create a database named `customer_operations` in PostgreSQL, then run this SQL in that database:
+Create a database named `customer_operations` in PostgreSQL.
+
+Connect to that database and run the following SQL to create the customers table:
 
 ```sql
 CREATE TABLE customers (
@@ -84,7 +86,13 @@ CREATE TABLE customers (
 
 ### 5. Configure environment variables
 
-Copy `.env.example` to a new file named `.env`, then set the values for your local PostgreSQL connection:
+Copy `.env.example` to a new file named `.env`:
+
+```bash
+cp .env.example .env
+```
+
+Update the `.env` file with your local PostgreSQL connection details:
 
 ```env
 DB_HOST=localhost
@@ -94,7 +102,9 @@ DB_USER=postgres
 DB_PASSWORD=your_database_password
 ```
 
-Do not commit your real `.env` file or database password. The `.gitignore` file excludes local secrets and the virtual environment.
+Replace the placeholder password with your local PostgreSQL password.
+
+**Security:** Do not commit your real `.env` file or database password. The `.gitignore` file excludes local secrets and the virtual environment.
 
 ### 6. Start the API
 
@@ -104,7 +114,11 @@ uvicorn main:app --reload
 
 ### 7. Open the interactive documentation
 
-Visit [http://127.0.0.1:8000/docs](http://127.0.0.1:8000/docs) while the local server is running. Use Swagger UI to test the endpoints.
+With the local server running, visit:
+
+[http://127.0.0.1:8000/docs](http://127.0.0.1:8000/docs)
+
+Use Swagger UI to explore and test the API endpoints.
 
 ## Verification
 
@@ -118,11 +132,13 @@ The API was tested locally using Swagger UI. Tests covered:
 - Deleting a customer
 - Not-found responses for unknown or deleted customer IDs
 
-## Project status and scope
+## Project Status and Scope
 
-The backend CRUD operations and PostgreSQL connection have been tested locally. This is a development project; it is not currently deployed as a production service. It does not yet include authentication, live AI functionality, WhatsApp or email integrations.
+The backend CRUD operations and PostgreSQL connection have been tested locally.
 
-## Planned improvements
+This is a development project; it is not currently deployed as a production service. It does not yet include authentication, live AI functionality, WhatsApp integration or email integration.
+
+## Planned Improvements
 
 - Connect the API to Project 06, the Customer Enquiry CRM interface
 - Add enquiry and customer activity records
